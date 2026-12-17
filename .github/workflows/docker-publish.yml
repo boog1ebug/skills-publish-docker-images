@@ -22,5 +22,5 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Build and push Docker image
         run: |
-          docker build . --tag ghcr.io/boog1ebug/skills-publish-docker-images/stackoverflown:main
+          docker build . --label "org.opencontainers.image.source=${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}" --tag ghcr.io/boog1ebug/skills-publish-docker-images/stackoverflown:main
           docker push ghcr.io/boog1ebug/skills-publish-docker-images/stackoverflown:main
