@@ -24,4 +24,3 @@ jobs:
         run: |
           docker build . --tag ghcr.io/boog1ebug/skills-publish-docker-images/stackoverflown:main
           docker push ghcr.io/boog1ebug/skills-publish-docker-images/stackoverflown:main
-          
